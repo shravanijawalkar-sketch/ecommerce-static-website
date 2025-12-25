@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <h2>Order Details</h2>
+  <form onsubmit="placeOrder(event)">
+    <input placeholder="Name" required>
+    <input placeholder="Phone" required>
+    <textarea placeholder="Address" required></textarea>
+    <select>
+      <option>Cash on Delivery</option>
+      <option>UPI</option>
+    </select>
+    <button type="submit">Place Order</button>
+  </form>
+</div>
+
+<script>
+function placeOrder(e){
+  e.preventDefault();
+  localStorage.removeItem("cart");
+  window.location.href="success.html";
+}
+</script>
+</body>
+</html>
